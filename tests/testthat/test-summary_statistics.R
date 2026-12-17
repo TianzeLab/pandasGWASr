@@ -44,6 +44,6 @@ test_that("parse loads downloaded files into a data.frame", {
   search_DF <- summary_statistics$search(PubMed_id = "20081858")
   summary_statistics$download(search_DF)
   df <- summary_statistics$parse(search_DF, interactive = FALSE)
-  expect_s4_class(df, "data.frame")
+  expect_s3_class(df, "data.frame")
   expect_true(nrow(df) > 0)
 })
